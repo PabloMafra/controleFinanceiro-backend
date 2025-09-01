@@ -3,7 +3,9 @@ import { Transaction } from '../types/Transaction';
 
 export class TransactionRepository {
   async getAll() {
-    const { data, error } = await supabase.from('movimentacao').select('*');
+    const { data, error } = await supabase.from('movimentacao')
+    .select('*')
+    .order('dia', { ascending: false });
     if (error) throw new Error(error.message);
     return data;
   }

@@ -36,7 +36,7 @@ router.post('/webhook/whatsapp', async (req, res) => {
     const from = message.from; // Número do usuário
     const text = message.text?.body;
 
-    console.log(`Mensagem recebida de ${from}: ${text}`);
+    // console.log(`Mensagem recebida de ${from}: ${text}`);
 
     if (!text) {
       return res.sendStatus(200);

@@ -15,13 +15,13 @@ export class CardController {
   static async create(req: Request, res: Response) {
     try {
       const { body } = req;
-      console.log(body)
+      // console.log(body)
       const userId = res.locals.user?.id;
 
       if (!userId) {
         return res.status(401).json({ message: 'Usuário não autenticado' });
       }
-      console.log(userId, 'userId**')
+      // console.log(userId, 'userId**')
       const cardData = {
         ...body,
         user_id: userId,

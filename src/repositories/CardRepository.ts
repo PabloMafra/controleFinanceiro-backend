@@ -16,7 +16,7 @@ export class CardRepository {
       cor: card.cor,
       user_id: card.user_id,
     };
-    console.log(payload)
+    // console.log(payload)
     const { error } = await supabase.from("cartao").insert(payload);
     if (error) throw new Error(error.message);
   }
